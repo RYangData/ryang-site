@@ -1,0 +1,179 @@
+{
+  "_readme": "Single source for the site. Run `npm run build` after editing. Only entries with \"visibility\": \"public\" are rendered. Set an entry to \"private\" to drop it. description_confirmed=false means the line was written from the repo name and a reviewer's notes: replace it with the repo's final GitHub description before publishing.",
+  "person": {
+    "name": "Richard Yang",
+    "intro": "I'm an AI engineer in London. I build LLM agents and evaluate them.",
+    "links": {
+      "github": "https://github.com/RYangData",
+      "linkedin": "TODO: add LinkedIn URL (not guessed)",
+      "email": "TODO: add a public contact email (not guessed)"
+    }
+  },
+  "sections": [
+    {
+      "id": "projects",
+      "title": "Projects",
+      "lede": "Agents, retrieval, fine-tuning and the evaluations around them.",
+      "items": [
+        {
+          "name": "meeting-notes-graphrag-agent",
+          "description": "A multi-turn agent over a corpus of meeting notes, combining hybrid retrieval, reranking and an LLM-extracted knowledge graph.",
+          "description_confirmed": false,
+          "repo": "https://github.com/RYangData/meeting-notes-graphrag-agent",
+          "live": null,
+          "tags": ["agents", "GraphRAG", "hybrid search", "evals"],
+          "visibility": "public"
+        },
+        {
+          "name": "astra-stock-analyst",
+          "description": "Multi-agent fundamental analysis of listed companies: market data feeds, a fixed scoring formula and LLM-written explanations.",
+          "description_confirmed": false,
+          "repo": "https://github.com/RYangData/astra-stock-analyst",
+          "live": null,
+          "tags": ["multi-agent", "finance", "MCP"],
+          "visibility": "public"
+        },
+        {
+          "name": "gemma3-finqa-sft-vs-grpo",
+          "description": "Fine-tuning Gemma 3 4B with SFT and GRPO for numerical reasoning on financial-report QA, with an exact-match and numeric-tolerance eval.",
+          "description_confirmed": false,
+          "repo": "https://github.com/RYangData/gemma3-finqa-sft-vs-grpo",
+          "live": null,
+          "tags": ["fine-tuning", "GRPO", "evals"],
+          "visibility": "public"
+        },
+        {
+          "name": "fpl-projection-backtest",
+          "description": "A Python re-implementation of a Fantasy Premier League points-projection method, with a squad optimiser and backtests.",
+          "description_confirmed": false,
+          "repo": "https://github.com/RYangData/fpl-projection-backtest",
+          "live": null,
+          "tags": ["forecasting", "optimisation", "backtesting"],
+          "visibility": "public"
+        },
+        {
+          "name": "clinical-trials-agent",
+          "description": "Two agents over the public ClinicalTrials.gov API: a searcher that turns questions into API calls and an analyst that answers in a reason-and-act loop.",
+          "description_confirmed": false,
+          "repo": "https://github.com/RYangData/clinical-trials-agent",
+          "live": null,
+          "tags": ["agents", "ReAct", "tool use"],
+          "visibility": "public"
+        },
+        {
+          "name": "agent-memory-and-observability",
+          "description": "Experiments with memory and tracing for LLM agents.",
+          "description_confirmed": false,
+          "repo": "https://github.com/RYangData/agent-memory-and-observability",
+          "live": null,
+          "tags": ["agents", "memory", "observability"],
+          "visibility": "public"
+        },
+        {
+          "name": "insurance-brochure-rag-dspy",
+          "description": "A RAG chatbot over insurance product brochures: document parsing, a vector store and DSPy-compiled answering, with a Streamlit UI.",
+          "description_confirmed": false,
+          "repo": "https://github.com/RYangData/insurance-brochure-rag-dspy",
+          "live": null,
+          "tags": ["RAG", "DSPy", "Qdrant"],
+          "visibility": "public"
+        },
+        {
+          "name": "llm-agents-from-first-principles",
+          "description": "LLM agents built up from first principles.",
+          "description_confirmed": false,
+          "repo": "https://github.com/RYangData/llm-agents-from-first-principles",
+          "live": null,
+          "tags": ["agents", "learning"],
+          "visibility": "public"
+        },
+        {
+          "name": "hybrid-search-pgvector",
+          "description": "Hybrid search in Postgres: pgvector embeddings and full-text search merged with reciprocal rank fusion, plus SQL filters.",
+          "description_confirmed": false,
+          "repo": "https://github.com/RYangData/hybrid-search-pgvector",
+          "live": null,
+          "tags": ["retrieval", "pgvector", "RRF"],
+          "visibility": "public"
+        },
+        {
+          "name": "llm-upskill-notes",
+          "description": "Study notes on LLM engineering.",
+          "description_confirmed": false,
+          "repo": "https://github.com/RYangData/llm-upskill-notes",
+          "live": null,
+          "tags": ["notes", "learning"],
+          "visibility": "public"
+        },
+        {
+          "name": "Runbook",
+          "description": "Free practice exams for five Claude certification exams.",
+          "description_confirmed": true,
+          "repo": null,
+          "live": "https://airunbookprep.com",
+          "tags": ["exam prep", "web app"],
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "id": "trips",
+      "title": "Trips",
+      "lede": "Trip companions I built with coding agents: maps, plans and places for one trip each.",
+      "items": [
+        { "name": "Côte d'Azur", "description": "Nice and Menton.", "description_confirmed": true, "repo": null, "live": "https://nice-anni-boo.vercel.app", "tags": ["trip companion"], "visibility": "public" },
+        { "name": "Paris", "description": "A long weekend in Paris.", "description_confirmed": true, "repo": null, "live": "https://paris-boo.vercel.app", "tags": ["trip companion"], "visibility": "public" },
+        { "name": "Valencia", "description": "Four days in Valencia.", "description_confirmed": true, "repo": null, "live": "https://valencia-boys.vercel.app", "tags": ["trip companion"], "visibility": "public" },
+        { "name": "Türkiye", "description": "Istanbul and Cappadocia.", "description_confirmed": true, "repo": null, "live": "https://turkey-app-neon.vercel.app", "tags": ["trip companion"], "visibility": "public" },
+        { "name": "Firenze", "description": "A few days in Florence.", "description_confirmed": true, "repo": null, "live": "https://florence-app-zeta.vercel.app/v2", "tags": ["trip companion"], "visibility": "public" },
+        { "name": "Dalmatia", "description": "Dubrovnik and Split.", "description_confirmed": true, "repo": null, "live": "https://holiday-app-tan.vercel.app", "tags": ["trip companion"], "visibility": "public" },
+        { "name": "Balkans", "description": "Corfu, Albania and Montenegro.", "description_confirmed": true, "repo": null, "live": "https://balkans-boys.vercel.app", "tags": ["trip companion"], "visibility": "public" },
+        { "name": "Grand Tour", "description": "A long loop around Europe.", "description_confirmed": true, "repo": null, "live": "https://europe-grand-tour.vercel.app", "tags": ["trip companion"], "visibility": "public" },
+        { "name": "London", "description": "Favourite London spots and places to eat.", "description_confirmed": true, "repo": null, "live": "https://london-app-seven.vercel.app", "tags": ["city guide"], "visibility": "private", "_note": "Private until the live site no longer shows workplace pins (see report)." }
+      ]
+    },
+    {
+      "id": "small-things",
+      "title": "Small things",
+      "lede": "Games and design studies, built for friends or for practice.",
+      "items": [
+        {
+          "name": "Headcount",
+          "description": "Guess a city's population, closest takes the round. Every question says whether it means the city proper, urban area or metro area.",
+          "description_confirmed": true,
+          "repo": "https://github.com/RYangData/headcount",
+          "live": "https://population-guess.vercel.app",
+          "tags": ["party game", "UN data"],
+          "visibility": "public"
+        },
+        {
+          "name": "Sixty",
+          "description": "A 60-second mental-maths race for up to 100 players, on the server's clock, with every answer judged by the server.",
+          "description_confirmed": true,
+          "repo": "https://github.com/RYangData/sixty",
+          "live": null,
+          "tags": ["multiplayer", "serverless"],
+          "visibility": "public"
+        },
+        {
+          "name": "Vested Stock League",
+          "description": "A twelve-month stock league between friends, scored on real prices.",
+          "description_confirmed": true,
+          "repo": null,
+          "live": "https://vsl-stock-league.vercel.app",
+          "tags": ["finance", "game"],
+          "visibility": "public"
+        },
+        {
+          "name": "Taikiru Home",
+          "description": "A landing page for a fictional interior studio: a front-end design study.",
+          "description_confirmed": true,
+          "repo": "https://github.com/RYangData/taikiru-home",
+          "live": "https://taikiru-home.vercel.app",
+          "tags": ["design study", "three.js"],
+          "visibility": "public"
+        }
+      ]
+    }
+  ]
+}

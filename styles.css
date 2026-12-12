@@ -1,0 +1,152 @@
+/* Working Paper: see DESIGN.md for the tokens and rules. */
+
+@font-face {
+  font-family: "Newsreader";
+  src: url("fonts/newsreader-latin-opsz-normal.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face { font-family: "IBM Plex Sans"; src: url("fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IBM Plex Sans"; src: url("fonts/ibm-plex-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "IBM Plex Sans"; src: url("fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url("fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+
+:root {
+  --paper: #f6f5f0;
+  --card: #fdfcf9;
+  --tag: #ecebe4;
+  --ink: #1c2220;
+  --ink-soft: #4b5350;
+  --accent: #235f59;
+  --accent-deep: #1a4843;
+  --line: #d9d6cc;
+
+  --serif: "Newsreader", "Iowan Old Style", Georgia, serif;
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  --radius: 14px;
+  --radius-small: 999px;
+  --shadow: 0 1px 2px rgb(28 34 32 / 0.04), 0 8px 24px -12px rgb(28 34 32 / 0.12);
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --measure: 72rem;
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1rem/1.6 var(--sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+ul { list-style: none; margin: 0; padding: 0; }
+h1, h2, h3, p { margin: 0; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skip { position: absolute; left: 1rem; top: -3rem; padding: 0.5rem 0.75rem; background: var(--ink); color: var(--paper); border-radius: 8px; z-index: 10; }
+.skip:focus { top: 1rem; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+/* Type scale: Display, H1, H2, H3, Body, Caption, Label. Nothing else. */
+.display { font: 400 clamp(2.75rem, 8vw, 5.25rem)/1 var(--serif); font-variation-settings: "opsz" 72; letter-spacing: -0.02em; }
+.section-title { font: 400 clamp(1.75rem, 4vw, 2.5rem)/1.1 var(--serif); font-variation-settings: "opsz" 48; letter-spacing: -0.01em; }
+.card-title { font: 500 1.3125rem/1.25 var(--serif); font-variation-settings: "opsz" 24; }
+.wordmark { font: 600 1rem/1.2 var(--sans); }
+.tags li { font: 500 0.75rem/1.4 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; }
+.card-desc, .section-lede, .footer-note, .card-links, .nav a { font-size: 0.9375rem; }
+
+/* Frosted masthead: the only glass. Cards scroll behind it. */
+.masthead {
+  position: sticky; top: 0; z-index: 5;
+  background: rgb(246 245 240 / 0.78);
+  -webkit-backdrop-filter: saturate(140%) blur(14px);
+  backdrop-filter: saturate(140%) blur(14px);
+  border-bottom: 1px solid rgb(217 214 204 / 0.8);
+}
+.masthead-inner {
+  max-width: var(--measure); margin: 0 auto; padding: 0.875rem var(--gutter);
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+}
+.wordmark { text-decoration: none; white-space: nowrap; }
+.nav { display: flex; gap: clamp(0.875rem, 3vw, 1.75rem); }
+.nav a { color: var(--ink-soft); text-decoration: none; white-space: nowrap; transition: color 160ms var(--ease); }
+.nav a:hover { color: var(--accent-deep); }
+
+main { max-width: var(--measure); margin: 0 auto; padding: 0 var(--gutter); }
+
+.hero { padding: clamp(3.5rem, 11vw, 7.5rem) 0 clamp(3rem, 8vw, 5rem); border-bottom: 1px solid var(--line); }
+
+.hero-intro { margin-top: 1.5rem; max-width: 34rem; font-size: clamp(1.0625rem, 2.2vw, 1.25rem); line-height: 1.55; color: var(--ink-soft); }
+.hero-actions { margin-top: 2.25rem; display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
+
+/* The CTA: default says the action, hover says what you get. Both faces share one grid cell, so nothing moves. */
+.cta {
+  display: inline-grid; grid-template-columns: auto auto; align-items: center; column-gap: 0.625rem;
+  padding: 0.8125rem 1.25rem; border-radius: var(--radius-small);
+  background: var(--accent); color: var(--paper); text-decoration: none; font-weight: 500;
+  box-shadow: var(--shadow);
+  transition: background-color 180ms var(--ease), transform 180ms var(--ease);
+}
+.cta-face { grid-area: 1 / 1; transition: opacity 180ms var(--ease), transform 180ms var(--ease); }
+.cta-win { opacity: 0; transform: translateY(4px); }
+.cta-arrow { grid-area: 1 / 2; }
+.cta:hover, .cta:focus-visible { background: var(--accent-deep); transform: translateY(-1px); }
+.cta:hover .cta-default, .cta:focus-visible .cta-default { opacity: 0; transform: translateY(-4px); }
+.cta:hover .cta-win, .cta:focus-visible .cta-win { opacity: 1; transform: none; }
+.cta:hover .cta-arrow, .cta:focus-visible .cta-arrow { animation: nudge 900ms var(--ease) infinite; }
+@keyframes nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(3px); } }
+
+.button-quiet {
+  padding: 0.75rem 1.125rem; border-radius: var(--radius-small); border: 1px solid var(--line);
+  color: var(--ink); text-decoration: none; font-weight: 500; background: var(--card);
+  transition: border-color 160ms var(--ease), color 160ms var(--ease);
+}
+.button-quiet:hover { border-color: var(--accent); color: var(--accent-deep); }
+
+.section { padding: clamp(3rem, 8vw, 5rem) 0 0; }
+.section-head { display: grid; gap: 0.5rem; margin-bottom: 1.75rem; max-width: 40rem; }
+.section-lede { color: var(--ink-soft); }
+
+.cards { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); }
+
+/* The one card. */
+.card {
+  position: relative; display: flex; flex-direction: column; gap: 0.75rem;
+  padding: 1.375rem 1.375rem 1.25rem; background: var(--card);
+  border: 1px solid var(--line); border-radius: var(--radius);
+  transition: border-color 180ms var(--ease), box-shadow 180ms var(--ease), transform 180ms var(--ease);
+}
+.card:hover { border-color: #bdb9ad; box-shadow: var(--shadow); transform: translateY(-1px); }
+.card-title { overflow-wrap: anywhere; }
+.card-title-link { text-decoration: none; }
+.card-title-link:hover { color: var(--accent-deep); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.card-desc { color: var(--ink-soft); }
+.tags { display: flex; flex-wrap: wrap; gap: 0.375rem; }
+.tags li { padding: 0.1875rem 0.5rem; border-radius: var(--radius-small); background: var(--tag); color: var(--ink-soft); }
+.card-links { margin-top: auto; padding-top: 0.25rem; display: flex; gap: 1.25rem; }
+.card-link { color: var(--accent); font-weight: 500; text-decoration: none; }
+.card-link::after { content: "→"; display: inline-block; margin-left: 0.3em; transition: transform 160ms var(--ease); }
+.card-link:hover { color: var(--accent-deep); text-decoration: underline; text-underline-offset: 3px; }
+.card-link:hover::after { transform: translateX(3px); }
+
+.footer { width: calc(100% - 2 * var(--gutter)); max-width: calc(var(--measure) - 2 * var(--gutter)); margin: clamp(4rem, 10vw, 6rem) auto 0; padding-top: 2rem; padding-bottom: 3rem; border-top: 1px solid var(--line); display: grid; gap: 0.5rem; }
+.footer-contact a { color: var(--accent); font-weight: 500; }
+.footer-contact a:hover { color: var(--accent-deep); }
+.footer-note { color: var(--ink-soft); }
+
+@media (max-width: 34rem) {
+  .masthead-inner { flex-wrap: wrap; row-gap: 0.25rem; }
+  .nav { width: 100%; justify-content: flex-start; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}

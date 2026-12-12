@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{name}}: AI engineer</title>
+  <meta name="description" content="{{name}}. {{intro}}">
+  <meta name="theme-color" content="#f6f5f0">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="wordmark" href="#top">{{name}}</a>
+      <nav aria-label="Sections">
+        <ul class="nav">{{nav}}</ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <h1 class="display" id="hero-title">{{name}}</h1>
+      <p class="hero-intro">{{intro}}</p>
+      <div class="hero-actions">
+        {{cta}}
+        {{github_button}}
+      </div>
+    </section>
+
+    {{sections}}
+  </main>
+
+  <footer class="footer">
+    <p class="footer-contact">{{contact}}</p>
+    <p class="footer-note">© {{year}} {{name}}. No cookies, no tracking.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "ryang-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal site: projects, trips and small things. Static, generated from projects.json.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/",
+    "dev": "python3 -m http.server 8080 --bind 127.0.0.1"
+  },
+  "engines": { "node": ">=20" }
+}

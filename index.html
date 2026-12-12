@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Richard Yang: AI engineer</title>
+  <meta name="description" content="Richard Yang. I&#39;m an AI engineer in London. I build LLM agents and evaluate them.">
+  <meta name="theme-color" content="#f6f5f0">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="wordmark" href="#top">Richard Yang</a>
+      <nav aria-label="Sections">
+        <ul class="nav"><li><a href="#projects">Projects</a></li><li><a href="#trips">Trips</a></li><li><a href="#small-things">Small things</a></li></ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <h1 class="display" id="hero-title">Richard Yang</h1>
+      <p class="hero-intro">I&#39;m an AI engineer in London. I build LLM agents and evaluate them.</p>
+      <div class="hero-actions">
+        <a class="cta" href="#projects"><span class="cta-face cta-default">See the projects</span><span class="cta-face cta-win" aria-hidden="true">11 projects to open</span><span class="cta-arrow" aria-hidden="true">→</span></a>
+        <a class="button-quiet" href="https://github.com/RYangData">GitHub</a>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <header class="section-head">
+        <h2 class="section-title" id="projects-title">Projects</h2>
+        <p class="section-lede">Agents, retrieval, fine-tuning and the evaluations around them.</p>
+      </header>
+      <ul class="cards">
+        <li class="card">
+          <h3 class="card-title"><a class="card-title-link" href="https://github.com/RYangData/meeting-notes-graphrag-agent">meeting-notes-graphrag-agent</a></h3>
+          <p class="card-desc">A multi-turn agent over a corpus of meeting notes, combining hybrid retrieval, reranking and an LLM-extracted knowledge graph.</p>
+          <ul class="tags" aria-label="Tags"><li>agents</li><li>GraphRAG</li><li>hybrid search</li><li>evals</li></ul>
+          <p class="card-links"><a class="card-link" href="https://github.com/RYangData/meeting-notes-graphrag-agent">Code<span class="sr-only"> for meeting-notes-graphrag-agent on GitHub</span></a></p>
+        </li>
+        <li class="card">
+          <h3 class="card-title"><a class="card-title-link" href="https://github.com/RYangData/astra-stock-analyst">astra-stock-analyst</a></h3>
+          <p class="card-desc">Multi-agent fundamental analysis of listed companies: market data feeds, a fixed scoring formula and LLM-written explanations.</p>
+          <ul class="tags" aria-label="Tags"><li>multi-agent</li><li>finance</li><li>MCP</li></ul>
+          <p class="card-links"><a class="card-link" href="https://github.com/RYangData/astra-stock-analyst">Code<span class="sr-only"> for astra-stock-analyst on GitHub</span></a></p>
+        </li>
+        <li class="card">
+          <h3 class="card-title"><a class="card-title-link" href="https://github.com/RYangData/gemma3-finqa-sft-vs-grpo">gemma3-finqa-sft-vs-grpo</a></h3>
+          <p class="card-desc">Fine-tuning Gemma 3 4B with SFT and GRPO for numerical reasoning on financial-report QA, with an exact-match and numeric-tolerance eval.</p>
+          <ul class="tags" aria-label="Tags"><li>fine-tuning</li><li>GRPO</li><li>evals</li></ul>
+          <p class="card-links"><a class="card-link" href="https://github.com/RYangData/gemma3-finqa-sft-vs-grpo">Code<span class="sr-only"> for gemma3-finqa-sft-vs-grpo on GitHub</span></a></p>
+        </li>
+        <li class="card">
+          <h3 class="card-title"><a class="card-title-link" href="https://github.com/RYangData/fpl-projection-backtest">fpl-projection-backtest</a></h3>
+          <p class="card-desc">A Python re-implementation of a Fantasy Premier League points-projection method, with a squad optimiser and backtests.</p>
+          <ul class="tags" aria-label="Tags"><li>forecasting</li><li>optimisation</li><li>backtesting</li></ul>
+          <p class="card-links"><a class="card-link" href="https://github.com/RYangData/fpl-projection-backtest">Code<span class="sr-only"> for fpl-projection-backtest on GitHub</span></a></p>
+        </li>
+        <li class="card">
+          <h3 class="card-title"><a class="card-title-link" href="https://github.com/RYangData/clinical-trials-agent">clinical-trials-agent</a></h3>
+          <p class="card-desc">Two agents over the public ClinicalTrials.gov API: a searcher that turns questions into API calls and an analyst that answers in a reason-and-act loop.</p>
+          <ul class="tags" aria-label="Tags"><li>agents</li><li>ReAct</li><li>tool use</li></ul>
+          <p class="card-links"><a class="card-link" href="https://github.com/RYangData/clinical-trials-agent">Code<span class="sr-only"> for clinical-trials-agent on GitHub</span></a></p>
+        </li>
+        <li class="card">
+          <h3 class="card-title"><a class="card-title-link" href="https://github.com/RYangData/agent-memory-and-observability">agent-memory-and-observability</a></h3>
+          <p class="card-desc">Experiments with memory and tracing for LLM agents.</p>
+          <ul class="tags" aria-label="Tags"><li>agents</li><li>memory</li><li>observability</li></ul>
+          <p class="card-links"><a class="card-link" href="https://github.com/RYangData/agent-memory-and-observability">Code<span class="sr-only"> for agent-memory-and-observability on GitHub</span></a></p>
+        </li>
+        <li class="card">
+          <h3 class="card-title"><a class="card-title-link" href="https://github.com/RYangData/insurance-brochure-rag-dspy">insurance-brochure-rag-dspy</a></h3>
+          <p class="card-desc">A RAG chatbot over insurance product brochures: document parsing, a vector store and DSPy-compiled answering, with a Streamlit UI.</p>
+          <ul class="tags" aria-label="Tags"><li>RAG</li><li>DSPy</li><li>Qdrant</li></ul>
+          <p class="card-links"><a class="card-link" href="https://github.com/RYangData/insurance-brochure-rag-dspy">Code<span class="sr-only"> for insurance-brochure-rag-dspy on GitHub</span></a></p>
+        </li>
+        <li class="card">
+          <h3 class="card-title"><a class="card-title-link" href="https://github.com/RYangData/llm-agents-from-first-principles">llm-agents-from-first-principles</a></h3>
+          <p class="card-desc">LLM agents built up from first principles.</p>
+          <ul class="tags" aria-label="Tags"><li>agents</li><li>learning</li></ul>
+          <p class="card-links"><a class="card-link" href="https://github.com/RYangData/llm-agents-from-first-principles">Code<span class="sr-only"> for llm-agents-from-first-principles on GitHub</span></a></p>
+        </li>
+        <li class="card">
+          <h3 class="card-title"><a class="card-title-link" href="https://github.com/RYangData/hybrid-search-pgvector">hybrid-search-pgvector</a></h3>
+          <p class="card-desc">Hybrid search in Postgres: pgvector embeddings and full-text search merged with reciprocal rank fusion, plus SQL filters.</p>
+          <ul class="tags" aria-label="Tags"><li>retrieval</li><li>pgvector</li><li>RRF</li></ul>
+          <p class="card-links"><a class="card-link" href="https://github.com/RYangData/hybrid-search-pgvector">Code<span class="sr-only"> for hybrid-search-pgvector on GitHub</span></a></p>
+        </li>
+        <li class="card">
+          <h3 class="card-title"><a class="card-title-link" href="https://github.com/RYangData/llm-upskill-notes">llm-upskill-notes</a></h3>
+          <p class="card-desc">Study notes on LLM engineering.</p>
+          <ul class="tags" aria-label="Tags"><li>notes</li><li>learning</li></ul>
+          <p class="card-links"><a class="card-link" href="https://github.com/RYangData/llm-upskill-notes">Code<span class="sr-only"> for llm-upskill-notes on GitHub</span></a></p>
+        </li>
+        <li class="card">
+          <h3 class="card-title"><a class="card-title-link" href="https://airunbookprep.com">Runbook</a></h3>
+          <p class="card-desc">Free practice exams for five Claude certification exams.</p>
+          <ul class="tags" aria-label="Tags"><li>exam prep</li><li>web app</li></ul>
+          <p class="card-links"><a class="card-link" href="https://airunbookprep.com">Live<span class="sr-only"> site for Runbook</span></a></p>
+        </li>
+      </ul>
+    </section>
+    <section class="section" id="trips" aria-labelledby="trips-title">
+      <header class="section-head">
+        <h2 class="section-title" id="trips-title">Trips</h2>
+        <p class="section-lede">Trip companions I built with coding agents: maps, plans and places for one trip each.</p>
+      </header>
+      <ul class="cards">
+        <li class="card">
+          <h3 class="card-title"><a class="card-title-link" href="https://nice-anni-boo.vercel.app">Côte d&#39;Azur</a></h3>
+          <p class="card-desc">Nice and Menton.</p>
+          <ul class="tags" aria-label="Tags"><li>trip companion</li></ul>
+          <p class="card-links"><a class="card-link" href="https://nice-anni-boo.vercel.app">Live<span class="sr-only"> site for Côte d&#39;Azur</span></a></p>
+        </li>
+        <li class="card">
+          <h3 class="card-title"><a class="card-title-link" href="https://paris-boo.vercel.app">Paris</a></h3>
+          <p class="card-desc">A long weekend in Paris.</p>
+          <ul class="tags" aria-label="Tags"><li>trip companion</li></ul>
+          <p class="card-links"><a class="card-link" href="https://paris-boo.vercel.app">Live<span class="sr-only"> site for Paris</span></a></p>
+        </li>
+        <li class="card">
+          <h3 class="card-title"><a class="card-title-link" href="https://valencia-boys.vercel.app">Valencia</a></h3>
+          <p class="card-desc">Four days in Valencia.</p>
+          <ul class="tags" aria-label="Tags"><li>trip companion</li></ul>
+          <p class="card-links"><a class="card-link" href="https://valencia-boys.vercel.app">Live<span class="sr-only"> site for Valencia</span></a></p>
+        </li>
+        <li class="card">
+          <h3 class="card-title"><a class="card-title-link" href="https://turkey-app-neon.vercel.app">Türkiye</a></h3>
+          <p class="card-desc">Istanbul and Cappadocia.</p>
+          <ul class="tags" aria-label="Tags"><li>trip companion</li></ul>
+          <p class="card-links"><a class="card-link" href="https://turkey-app-neon.vercel.app">Live<span class="sr-only"> site for Türkiye</span></a></p>
+        </li>
+        <li class="card">
+          <h3 class="card-title"><a class="card-title-link" href="https://florence-app-zeta.vercel.app/v2">Firenze</a></h3>
+          <p class="card-desc">A few days in Florence.</p>
+          <ul class="tags" aria-label="Tags"><li>trip companion</li></ul>
+          <p class="card-links"><a class="card-link" href="https://florence-app-zeta.vercel.app/v2">Live<span class="sr-only"> site for Firenze</span></a></p>
+        </li>
+        <li class="card">
+          <h3 class="card-title"><a class="card-title-link" href="https://holiday-app-tan.vercel.app">Dalmatia</a></h3>
+          <p class="card-desc">Dubrovnik and Split.</p>
+          <ul class="tags" aria-label="Tags"><li>trip companion</li></ul>
+          <p class="card-links"><a class="card-link" href="https://holiday-app-tan.vercel.app">Live<span class="sr-only"> site for Dalmatia</span></a></p>
+        </li>
+        <li class="card">
+          <h3 class="card-title"><a class="card-title-link" href="https://balkans-boys.vercel.app">Balkans</a></h3>
+          <p class="card-desc">Corfu, Albania and Montenegro.</p>
+          <ul class="tags" aria-label="Tags"><li>trip companion</li></ul>
+          <p class="card-links"><a class="card-link" href="https://balkans-boys.vercel.app">Live<span class="sr-only"> site for Balkans</span></a></p>
+        </li>
+        <li class="card">
+          <h3 class="card-title"><a class="card-title-link" href="https://europe-grand-tour.vercel.app">Grand Tour</a></h3>
+          <p class="card-desc">A long loop around Europe.</p>
+          <ul class="tags" aria-label="Tags"><li>trip companion</li></ul>
+          <p class="card-links"><a class="card-link" href="https://europe-grand-tour.vercel.app">Live<span class="sr-only"> site for Grand Tour</span></a></p>
+        </li>
+      </ul>
+    </section>
+    <section class="section" id="small-things" aria-labelledby="small-things-title">
+      <header class="section-head">
+        <h2 class="section-title" id="small-things-title">Small things</h2>
+        <p class="section-lede">Games and design studies, built for friends or for practice.</p>
+      </header>
+      <ul class="cards">
+        <li class="card">
+          <h3 class="card-title"><a class="card-title-link" href="https://github.com/RYangData/headcount">Headcount</a></h3>
+          <p class="card-desc">Guess a city&#39;s population, closest takes the round. Every question says whether it means the city proper, urban area or metro area.</p>
+          <ul class="tags" aria-label="Tags"><li>party game</li><li>UN data</li></ul>
+          <p class="card-links"><a class="card-link" href="https://github.com/RYangData/headcount">Code<span class="sr-only"> for Headcount on GitHub</span></a><a class="card-link" href="https://population-guess.vercel.app">Live<span class="sr-only"> site for Headcount</span></a></p>
+        </li>
+        <li class="card">
+          <h3 class="card-title"><a class="card-title-link" href="https://github.com/RYangData/sixty">Sixty</a></h3>
+          <p class="card-desc">A 60-second mental-maths race for up to 100 players, on the server&#39;s clock, with every answer judged by the server.</p>
+          <ul class="tags" aria-label="Tags"><li>multiplayer</li><li>serverless</li></ul>
+          <p class="card-links"><a class="card-link" href="https://github.com/RYangData/sixty">Code<span class="sr-only"> for Sixty on GitHub</span></a></p>
+        </li>
+        <li class="card">
+          <h3 class="card-title"><a class="card-title-link" href="https://vsl-stock-league.vercel.app">Vested Stock League</a></h3>
+          <p class="card-desc">A twelve-month stock league between friends, scored on real prices.</p>
+          <ul class="tags" aria-label="Tags"><li>finance</li><li>game</li></ul>
+          <p class="card-links"><a class="card-link" href="https://vsl-stock-league.vercel.app">Live<span class="sr-only"> site for Vested Stock League</span></a></p>
+        </li>
+        <li class="card">
+          <h3 class="card-title"><a class="card-title-link" href="https://github.com/RYangData/taikiru-home">Taikiru Home</a></h3>
+          <p class="card-desc">A landing page for a fictional interior studio: a front-end design study.</p>
+          <ul class="tags" aria-label="Tags"><li>design study</li><li>three.js</li></ul>
+          <p class="card-links"><a class="card-link" href="https://github.com/RYangData/taikiru-home">Code<span class="sr-only"> for Taikiru Home on GitHub</span></a><a class="card-link" href="https://taikiru-home.vercel.app">Live<span class="sr-only"> site for Taikiru Home</span></a></p>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-contact"><a href="https://github.com/RYangData">GitHub</a></p>
+    <p class="footer-note">© 2026 Richard Yang. No cookies, no tracking.</p>
+  </footer>
+</body>
+</html>
