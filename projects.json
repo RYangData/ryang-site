@@ -17,8 +17,8 @@
       "items": [
         {
           "name": "meeting-notes-graphrag-agent",
-          "description": "A multi-turn agent over a corpus of meeting notes, combining hybrid retrieval, reranking and an LLM-extracted knowledge graph.",
-          "description_confirmed": false,
+          "description": "Chat agent over meeting notes and transcripts: hybrid search plus an LLM-extracted knowledge graph, three agent architectures, and an IR + LLM-judge eval harness.",
+          "description_confirmed": true,
           "repo": "https://github.com/RYangData/meeting-notes-graphrag-agent",
           "live": null,
           "tags": [
@@ -57,8 +57,8 @@
         },
         {
           "name": "fpl-projection-backtest",
-          "description": "A Python re-implementation of a Fantasy Premier League points-projection method, with a squad optimiser and backtests.",
-          "description_confirmed": false,
+          "description": "Fantasy Premier League projection engine with a walk-forward backtest, baseline ladder and bootstrap CIs (Python, stdlib only).",
+          "description_confirmed": true,
           "repo": "https://github.com/RYangData/fpl-projection-backtest",
           "live": null,
           "tags": [
@@ -130,7 +130,7 @@
             "pgvector",
             "RRF"
           ],
-          "visibility": "public"
+          "visibility": "hidden"
         },
         {
           "name": "llm-upskill-notes",
@@ -146,7 +146,7 @@
         },
         {
           "name": "Runbook",
-          "description": "Write-up of Runbook, my live exam-prep site for the Claude certifications: an AI-written question bank checked by blind AI reviewers, and a server-side payment gate.",
+          "description": "Practice exams for the Claude certification exams.",
           "description_confirmed": true,
           "repo": "https://github.com/RYangData/runbook-writeup",
           "live": "https://airunbookprep.com",
@@ -154,7 +154,7 @@
             "exam prep",
             "web app"
           ],
-          "visibility": "public"
+          "visibility": "private"
         }
       ]
     },
