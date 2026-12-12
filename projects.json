@@ -2,14 +2,14 @@
   "_readme": "Single source for the site. Run `npm run build` after editing. visibility: \"public\" = card with repo and live links; \"private\" = card with the live link only (repo link withheld; dropped if there is no live link); \"hidden\" = not rendered. description_confirmed=false means the line is a draft: replace it with the repo's GitHub description before publishing.",
   "person": {
     "name": "Richard Yang",
-    "intro": "Generative AI Data Scientist at Amazon (Alexa for Shopping), London. I build LLM agents and the evaluation behind them.",
+    "intro": "AI Engineer / FDE at Amazon (Alexa for Shopping), London. I build LLM agents and the evaluation behind them.",
     "links": {
       "github": "https://github.com/RYangData",
       "linkedin": "https://www.linkedin.com/in/richard-yang-737a99139",
       "email": "r.yangdata@gmail.com",
       "resume": "resume.pdf"
     },
-    "role": "Generative AI Data Scientist",
+    "role": "AI Engineer / FDE",
     "location": "London",
     "about": [
       "Currently at Amazon, on Alexa for Shopping, where I work on LLM agents and the evaluation that decides whether they ship.",
@@ -20,7 +20,7 @@
       {
         "org": "Amazon · Alexa for Shopping",
         "now": true,
-        "role": "Generative AI Data Scientist"
+        "role": "AI Engineer / FDE"
       },
       {
         "org": "PwC Australia",
@@ -32,7 +32,7 @@
       },
       {
         "org": "Deloitte Consulting",
-        "role": "Generative AI · Computer Vision · Time Series"
+        "role": "AI FDE · Generative AI · Computer Vision · Time Series"
       },
       {
         "org": "ANZ Bank",
