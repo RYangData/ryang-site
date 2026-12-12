@@ -45,6 +45,17 @@ export function render(data, template) {
   const email = person.links.email && /^\S+@\S+\.\S+$/.test(person.links.email) ? person.links.email : null;
   if (email) contact.push(`<a href="mailto:${esc(email)}">${esc(email)}</a>`);
 
+  const about = (person.about || [person.intro]).map((t) => `<p>${esc(t)}</p>`).join('\n        ');
+  const sub = [person.role, person.location].filter(Boolean).map(esc).join(' · ');
+  const heroLinks = [];
+  if (email) heroLinks.push(`<a href="mailto:${esc(email)}">${esc(email)}</a>`);
+  if (usable(person.links.linkedin)) heroLinks.push(`<a href="${esc(person.links.linkedin)}">LinkedIn</a>`);
+  if (typeof person.links.resume === 'string' && /^[\w.-]+\.pdf$/.test(person.links.resume)) heroLinks.push(`<a href="${esc(person.links.resume)}">Resume</a>`);
+  if (usable(person.links.github)) heroLinks.push(`<a href="${esc(person.links.github)}">GitHub</a>`);
+  const experience = (person.experience || [])
+    .map((e) => `<li><span class="exp-org">${esc(e.org)}${e.now ? ' <span class="exp-now">now</span>' : ''}</span><span class="exp-role">${esc(e.role)}</span></li>`)
+    .join('\n          ');
+
   const nav = sections.map((s) => `<li><a href="#${esc(s.id)}">${esc(s.title)}</a></li>`).join('');
   const body = sections
     .map(
@@ -67,6 +78,10 @@ export function render(data, template) {
   return template
     .replaceAll('{{name}}', esc(person.name))
     .replaceAll('{{intro}}', esc(person.intro))
+    .replace('{{about}}', about)
+    .replace('{{sub}}', sub)
+    .replace('{{hero_links}}', heroLinks.join(''))
+    .replace('{{experience}}', experience)
     .replace('{{nav}}', nav)
     .replace('{{cta}}', cta)
     .replace('{{github_button}}', usable(person.links.github) ? `<a class="button-quiet" href="${esc(person.links.github)}">GitHub</a>` : '')

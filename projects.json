@@ -2,12 +2,51 @@
   "_readme": "Single source for the site. Run `npm run build` after editing. visibility: \"public\" = card with repo and live links; \"private\" = card with the live link only (repo link withheld; dropped if there is no live link); \"hidden\" = not rendered. description_confirmed=false means the line is a draft: replace it with the repo's GitHub description before publishing.",
   "person": {
     "name": "Richard Yang",
-    "intro": "I like building things that solve real problems with AI. Came up through stats and classic ML, got hooked on deep learning, and haven't stopped building since. Ex-Deloitte, now FAANG. London.",
+    "intro": "Generative AI Data Scientist at Amazon (Alexa for Shopping), London. I build LLM agents and the evaluation behind them.",
     "links": {
       "github": "https://github.com/RYangData",
-      "linkedin": "TODO: add LinkedIn URL (not guessed)",
-      "email": "TODO: add a public contact email (not guessed)"
-    }
+      "linkedin": "https://www.linkedin.com/in/richard-yang-737a99139",
+      "email": "r.yangdata@gmail.com",
+      "resume": "resume.pdf"
+    },
+    "role": "Generative AI Data Scientist",
+    "location": "London",
+    "about": [
+      "Currently at Amazon, on Alexa for Shopping, where I work on LLM agents and the evaluation that decides whether they ship.",
+      "Before that I was a founding AI engineer at PwC and Gilbert & Tobin, and spent my early years at Deloitte building for large enterprises across a lot of industries: time series and classic ML first, then computer vision, then generative AI.",
+      "I studied a Master of Data Science at the University of Melbourne after computer science at Monash. I came for the stats, stayed for the deep learning, and mostly I just like building things."
+    ],
+    "experience": [
+      {
+        "org": "Amazon · Alexa for Shopping",
+        "now": true,
+        "role": "Generative AI Data Scientist"
+      },
+      {
+        "org": "PwC Australia",
+        "role": "Founding AI Engineer · AI Centre of Excellence"
+      },
+      {
+        "org": "Gilbert & Tobin",
+        "role": "Founding AI Engineer · Full-stack GenAI"
+      },
+      {
+        "org": "Deloitte Consulting",
+        "role": "Generative AI · Computer Vision · Time Series"
+      },
+      {
+        "org": "ANZ Bank",
+        "role": "Data Scientist · NLP"
+      },
+      {
+        "org": "University of Melbourne",
+        "role": "Master of Data Science · Deep learning research"
+      },
+      {
+        "org": "Monash University",
+        "role": "BSc Computer Science"
+      }
+    ]
   },
   "sections": [
     {

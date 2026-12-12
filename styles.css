@@ -150,3 +150,21 @@ main { max-width: var(--measure); margin: 0 auto; padding: 0 var(--gutter); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* Opening: name, role, three plain paragraphs, contact links, then a quiet experience list. */
+.hero { max-width: 44rem; }
+.hero .display { font-size: clamp(2.25rem, 6vw, 3.25rem); }
+.hero-sub { margin-top: 0.75rem; color: var(--ink-soft); font-size: 0.9375rem; }
+.hero-about { margin-top: 2.25rem; display: grid; gap: 1rem; font: 400 1.0625rem/1.7 var(--serif); font-variation-settings: "opsz" 18; color: var(--ink); }
+.hero-links { margin-top: 2.25rem; display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; font-size: 0.9375rem; }
+.hero-links a { color: var(--accent); text-decoration: none; }
+.hero-links a:hover { color: var(--accent-deep); text-decoration: underline; text-underline-offset: 3px; }
+.experience { margin-top: 3rem; padding-top: 2.25rem; border-top: 1px solid var(--line); }
+.eyebrow { font: 500 0.75rem/1.4 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-soft); }
+.exp { list-style: none; margin: 1rem 0 0; padding: 0; }
+.exp li { display: grid; grid-template-columns: minmax(13rem, 18rem) 1fr; gap: 0.25rem 1.5rem; padding: 0.7rem 0; border-top: 1px solid var(--line); font-size: 0.9375rem; }
+.exp li:last-child { border-bottom: 1px solid var(--line); }
+.exp-org { color: var(--ink); }
+.exp-role { color: var(--ink-soft); }
+.exp-now { margin-left: 0.5rem; padding: 0.05rem 0.45rem; border-radius: 4px; background: var(--tag); color: var(--accent-deep); font: 500 0.75rem/1.4 var(--mono); }
+@media (max-width: 34rem) { .exp li { grid-template-columns: 1fr; } }
