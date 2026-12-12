@@ -10,24 +10,36 @@ const items = data.sections.flatMap((s) => s.items);
 test('every entry has the fields the page needs', () => {
   for (const i of items) {
     assert.ok(i.name && i.description, `name and description: ${i.name}`);
-    assert.ok(['public', 'private'].includes(i.visibility), `visibility: ${i.name}`);
+    assert.ok(['public', 'private', 'hidden'].includes(i.visibility), `visibility: ${i.name}`);
     assert.ok(Array.isArray(i.tags), `tags: ${i.name}`);
     for (const k of ['repo', 'live']) assert.ok(i[k] === null || usable(i[k]), `${k} is null or https: ${i.name}`);
     if (i.repo) assert.match(i.repo, /^https:\/\/github\.com\/RYangData\/[\w.-]+$/, `repo under RYangData: ${i.name}`);
   }
 });
 
-test('private entries are not rendered', () => {
+const escName = (n) => n.replace(/'/g, '&#39;');
+
+test('hidden entries are not rendered at all', () => {
+  const html = render(data, template);
+  for (const i of items.filter((x) => x.visibility === 'hidden')) {
+    assert.ok(!html.includes(`>${escName(i.name)}<`), `${i.name} hidden`);
+    if (i.live) assert.ok(!html.includes(i.live), `${i.name} live link hidden`);
+    if (i.repo) assert.ok(!html.includes(i.repo), `${i.name} repo link hidden`);
+  }
+});
+
+test('private entries show the live link but never the repo link', () => {
   const html = render(data, template);
   for (const i of items.filter((x) => x.visibility === 'private')) {
-    assert.ok(!html.includes(`>${i.name}<`), `${i.name} hidden`);
-    if (i.live) assert.ok(!html.includes(i.live), `${i.name} link hidden`);
+    if (i.repo) assert.ok(!html.includes(i.repo), `${i.name} repo withheld`);
+    if (i.live) assert.ok(html.includes(i.live), `${i.name} live shown`);
+    else assert.ok(!html.includes(`>${escName(i.name)}<`), `${i.name} dropped: nothing to link`);
   }
 });
 
 test('a section with no public entries disappears, nav included', () => {
   const copy = structuredClone(data);
-  copy.sections.find((s) => s.id === 'trips').items.forEach((i) => (i.visibility = 'private'));
+  copy.sections.find((s) => s.id === 'trips').items.forEach((i) => (i.visibility = 'hidden'));
   const html = render(copy, template);
   assert.ok(!html.includes('id="trips"'));
   assert.ok(!html.includes('href="#trips"'));

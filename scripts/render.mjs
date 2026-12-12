@@ -3,12 +3,19 @@
 const esc = (s) =>
   String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 
+// visibility: "public" = card with repo and live links; "private" = card with the live link only (repo withheld);
+// "hidden" = not rendered. A "private" entry with no live link has nothing to show, so it is dropped too.
 // A link value is usable only if it is a real https URL (or mailto for email). TODO placeholders are skipped.
 export const usable = (v) => typeof v === 'string' && /^(https:\/\/|mailto:)\S+$/.test(v);
 
 export function visibleSections(data) {
   return data.sections
-    .map((s) => ({ ...s, items: s.items.filter((i) => i.visibility === 'public') }))
+    .map((s) => ({
+      ...s,
+      items: s.items
+        .filter((i) => i.visibility === 'public' || (i.visibility === 'private' && usable(i.live)))
+        .map((i) => (i.visibility === 'public' ? i : { ...i, repo: null })),
+    }))
     .filter((s) => s.items.length > 0);
 }
 

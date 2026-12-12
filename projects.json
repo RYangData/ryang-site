@@ -1,5 +1,5 @@
 {
-  "_readme": "Single source for the site. Run `npm run build` after editing. Only entries with \"visibility\": \"public\" are rendered. Set an entry to \"private\" to drop it. description_confirmed=false means the line was written from the repo name and a reviewer's notes: replace it with the repo's final GitHub description before publishing.",
+  "_readme": "Single source for the site. Run `npm run build` after editing. visibility: \"public\" = card with repo and live links; \"private\" = card with the live link only (repo link withheld; dropped if there is no live link); \"hidden\" = not rendered. description_confirmed=false means the line is a draft: replace it with the repo's GitHub description before publishing.",
   "person": {
     "name": "Richard Yang",
     "intro": "I'm an AI engineer in London. I build LLM agents and evaluate them.",
@@ -31,8 +31,8 @@
         },
         {
           "name": "astra-stock-analyst",
-          "description": "Multi-agent fundamental analysis of listed companies: market data feeds, a fixed scoring formula and LLM-written explanations.",
-          "description_confirmed": false,
+          "description": "Multi-agent fundamental stock analysis: deterministic scoring and peer valuation, a Claude tool-use agent, an MCP server and a 3D web UI.",
+          "description_confirmed": true,
           "repo": "https://github.com/RYangData/astra-stock-analyst",
           "live": null,
           "tags": [
@@ -44,8 +44,8 @@
         },
         {
           "name": "gemma3-finqa-sft-vs-grpo",
-          "description": "Fine-tuning Gemma 3 4B with SFT and GRPO for numerical reasoning on financial-report QA, with an exact-match and numeric-tolerance eval.",
-          "description_confirmed": false,
+          "description": "Fine-tuning Gemma 3 4B with SFT and GRPO for numerical QA over financial reports (ConvFinQA), with a rounding-tolerant eval.",
+          "description_confirmed": true,
           "repo": "https://github.com/RYangData/gemma3-finqa-sft-vs-grpo",
           "live": null,
           "tags": [
@@ -70,8 +70,8 @@
         },
         {
           "name": "clinical-trials-agent",
-          "description": "Two agents over the public ClinicalTrials.gov API: a searcher that turns questions into API calls and an analyst that answers in a reason-and-act loop.",
-          "description_confirmed": false,
+          "description": "Two LLM agents that answer questions about clinical trials from the public ClinicalTrials.gov API, citing NCT IDs.",
+          "description_confirmed": true,
           "repo": "https://github.com/RYangData/clinical-trials-agent",
           "live": null,
           "tags": [
@@ -96,8 +96,8 @@
         },
         {
           "name": "insurance-brochure-rag-dspy",
-          "description": "A RAG chatbot over insurance product brochures: document parsing, a vector store and DSPy-compiled answering, with a Streamlit UI.",
-          "description_confirmed": false,
+          "description": "RAG chatbot over two public insurance brochures: LlamaParse, Qdrant, a two-hop DSPy program with bootstrapped few-shot demos, and Streamlit.",
+          "description_confirmed": true,
           "repo": "https://github.com/RYangData/insurance-brochure-rag-dspy",
           "live": null,
           "tags": [
@@ -121,8 +121,8 @@
         },
         {
           "name": "hybrid-search-pgvector",
-          "description": "Hybrid search in Postgres: pgvector embeddings and full-text search merged with reciprocal rank fusion, plus SQL filters.",
-          "description_confirmed": false,
+          "description": "Hybrid search in plain Postgres: pgvector embeddings plus full-text search fused with Reciprocal Rank Fusion, over synthetic repair tickets.",
+          "description_confirmed": true,
           "repo": "https://github.com/RYangData/hybrid-search-pgvector",
           "live": null,
           "tags": [
@@ -134,8 +134,8 @@
         },
         {
           "name": "llm-upskill-notes",
-          "description": "Study notes on LLM engineering.",
-          "description_confirmed": false,
+          "description": "Study notes from 2024: transformers from scratch (attention, positional encoding, layer norm) and notes on LangGraph and CrewAI agent patterns.",
+          "description_confirmed": true,
           "repo": "https://github.com/RYangData/llm-upskill-notes",
           "live": null,
           "tags": [
@@ -189,19 +189,8 @@
           "name": "Valencia",
           "description": "Four days in Valencia.",
           "description_confirmed": true,
-          "repo": null,
+          "repo": "https://github.com/RYangData/trip-valencia",
           "live": "https://valencia-boys.vercel.app",
-          "tags": [
-            "trip companion"
-          ],
-          "visibility": "public"
-        },
-        {
-          "name": "Türkiye",
-          "description": "Istanbul and Cappadocia.",
-          "description_confirmed": true,
-          "repo": null,
-          "live": "https://turkey-app-neon.vercel.app",
           "tags": [
             "trip companion"
           ],
@@ -211,8 +200,8 @@
           "name": "Firenze",
           "description": "A few days in Florence.",
           "description_confirmed": true,
-          "repo": null,
-          "live": "https://florence-app-zeta.vercel.app/v2",
+          "repo": "https://github.com/RYangData/trip-florence",
+          "live": "https://florence-app-zeta.vercel.app",
           "tags": [
             "trip companion"
           ],
@@ -233,7 +222,7 @@
           "name": "Balkans",
           "description": "Corfu, Albania and Montenegro.",
           "description_confirmed": true,
-          "repo": null,
+          "repo": "https://github.com/RYangData/trip-balkans",
           "live": "https://balkans-boys.vercel.app",
           "tags": [
             "trip companion"
@@ -249,43 +238,76 @@
           "tags": [
             "trip companion"
           ],
-          "visibility": "public"
+          "visibility": "public",
+          "_note": "Live deployment predates the /api/packing fix; redeploy before launch."
+        },
+        {
+          "name": "Türkiye",
+          "description": "Istanbul and Cappadocia.",
+          "description_confirmed": true,
+          "repo": "https://github.com/RYangData/trip-turkey",
+          "live": "https://turkey-app-neon.vercel.app",
+          "tags": [
+            "trip companion"
+          ],
+          "visibility": "private"
         },
         {
           "name": "Hong Kong",
-          "description": "A trip companion for Hong Kong.",
+          "description": "New Year's Eve in Hong Kong and Shenzhen.",
           "description_confirmed": true,
-          "repo": null,
+          "repo": "https://github.com/RYangData/trip-hongkong",
           "live": "https://hongkong-app.vercel.app",
           "tags": [
             "trip companion"
           ],
-          "visibility": "private",
-          "_note": "Repo staged PRIVATE (venue marketing photos); live alias not checked."
+          "visibility": "private"
         },
         {
           "name": "Paris, New Year",
-          "description": "New Year's Eve in Paris.",
+          "description": "New Year's Eve in Paris with friends.",
           "description_confirmed": true,
-          "repo": null,
+          "repo": "https://github.com/RYangData/trip-paris-nye",
           "live": "https://paris-nye-app.vercel.app",
           "tags": [
             "trip companion"
           ],
-          "visibility": "private",
-          "_note": "Repo staged PRIVATE; live alias not checked."
+          "visibility": "private"
+        },
+        {
+          "name": "Boys' Night",
+          "description": "A plan for a night out in Knightsbridge and Chelsea.",
+          "description_confirmed": true,
+          "repo": "https://github.com/RYangData/boys-night",
+          "live": "https://boys-night-knightsbridge.vercel.app",
+          "tags": [
+            "night out"
+          ],
+          "visibility": "private"
+        },
+        {
+          "name": "Málaga",
+          "description": "A road trip around Málaga and the Costa del Sol.",
+          "description_confirmed": true,
+          "repo": "https://github.com/RYangData/trip-malaga",
+          "live": "https://malaga-costa-del-sol.vercel.app",
+          "tags": [
+            "trip companion"
+          ],
+          "visibility": "hidden",
+          "_note": "Hidden: the live deployment still shows booking details (see the trip-malaga staging report). Set to private once the edited source is deployed."
         },
         {
           "name": "London",
           "description": "Favourite London spots and places to eat.",
           "description_confirmed": true,
-          "repo": null,
+          "repo": "https://github.com/RYangData/trip-london",
           "live": "https://london-app-seven.vercel.app",
           "tags": [
-            "city guide"
+            "trip companion"
           ],
-          "visibility": "private",
-          "_note": "Private until the live site no longer shows workplace pins (see report)."
+          "visibility": "hidden",
+          "_note": "Hidden: the live deployment still shows workplace details (see the trip-london staging report). Set to private once the edited source is deployed."
         }
       ]
     },

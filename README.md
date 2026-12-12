@@ -21,7 +21,7 @@ npm run dev        # http://127.0.0.1:8080 (python3 http.server, loopback only)
 
 Each entry has `name`, `description`, `repo` (a `https://github.com/RYangData/...` URL or `null`), `live` (an https URL or `null`), `tags` and `visibility`.
 
-- Only entries with `"visibility": "public"` are rendered. Set an entry to `"private"` and rebuild to drop it. A section with no public entries disappears, along with its nav link.
+- `visibility` has three values. `"public"` shows the card with its Code and Live links. `"private"` shows the card with the Live link only, keeping the repo link back; an entry with no live link is then dropped. `"hidden"` removes the entry completely. A section left with nothing to show disappears, along with its nav link.
 - Links that are not real https URLs (for example the `TODO` placeholders for LinkedIn and email) are never rendered.
 - `description_confirmed: false` marks a line that should be replaced with the repo's own GitHub description. The build prints how many are left.
 
