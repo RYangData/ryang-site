@@ -83,8 +83,8 @@
         },
         {
           "name": "agent-memory-and-observability",
-          "description": "Experiments with memory and tracing for LLM agents.",
-          "description_confirmed": false,
+          "description": "Agent memory built up one layer at a time (working, episodic, semantic/RAG, procedural), and one agent traced with Arize Phoenix and W&B Weave.",
+          "description_confirmed": true,
           "repo": "https://github.com/RYangData/agent-memory-and-observability",
           "live": null,
           "tags": [
@@ -109,8 +109,8 @@
         },
         {
           "name": "llm-agents-from-first-principles",
-          "description": "LLM agents built up from first principles.",
-          "description_confirmed": false,
+          "description": "Self-study curriculum: LLM agents from the wire format up (raw tool use, agent loop, skills, MCP and A2A by hand, multi-agent, capstone).",
+          "description_confirmed": true,
           "repo": "https://github.com/RYangData/llm-agents-from-first-principles",
           "live": null,
           "tags": [
@@ -146,9 +146,9 @@
         },
         {
           "name": "Runbook",
-          "description": "Free practice exams for five Claude certification exams.",
+          "description": "Write-up of Runbook, my live exam-prep site for the Claude certifications: an AI-written question bank checked by blind AI reviewers, and a server-side payment gate.",
           "description_confirmed": true,
-          "repo": null,
+          "repo": "https://github.com/RYangData/runbook-writeup",
           "live": "https://airunbookprep.com",
           "tags": [
             "exam prep",
