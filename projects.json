@@ -123,7 +123,7 @@
           "name": "hybrid-search-pgvector",
           "description": "Hybrid search in plain Postgres: pgvector embeddings plus full-text search fused with Reciprocal Rank Fusion, over synthetic repair tickets.",
           "description_confirmed": true,
-          "repo": "https://github.com/RYangData/hybrid-search-pgvector",
+          "repo": null,
           "live": null,
           "tags": [
             "retrieval",
@@ -148,7 +148,7 @@
           "name": "Runbook",
           "description": "Practice exams for the Claude certification exams.",
           "description_confirmed": true,
-          "repo": "https://github.com/RYangData/runbook-writeup",
+          "repo": null,
           "live": "https://airunbookprep.com",
           "tags": [
             "exam prep",
@@ -245,7 +245,7 @@
           "name": "Türkiye",
           "description": "Istanbul and Cappadocia.",
           "description_confirmed": true,
-          "repo": "https://github.com/RYangData/trip-turkey",
+          "repo": null,
           "live": "https://turkey-app-neon.vercel.app",
           "tags": [
             "trip companion"
@@ -256,7 +256,7 @@
           "name": "Hong Kong",
           "description": "New Year's Eve in Hong Kong and Shenzhen.",
           "description_confirmed": true,
-          "repo": "https://github.com/RYangData/trip-hongkong",
+          "repo": null,
           "live": "https://hongkong-app.vercel.app",
           "tags": [
             "trip companion"
@@ -267,7 +267,7 @@
           "name": "Paris, New Year",
           "description": "New Year's Eve in Paris with friends.",
           "description_confirmed": true,
-          "repo": "https://github.com/RYangData/trip-paris-nye",
+          "repo": null,
           "live": "https://paris-nye-app.vercel.app",
           "tags": [
             "trip companion"
@@ -278,7 +278,7 @@
           "name": "Boys' Night",
           "description": "A plan for a night out in Knightsbridge and Chelsea.",
           "description_confirmed": true,
-          "repo": "https://github.com/RYangData/boys-night",
+          "repo": null,
           "live": "https://boys-night-knightsbridge.vercel.app",
           "tags": [
             "night out"
@@ -289,7 +289,7 @@
           "name": "Málaga",
           "description": "A road trip around Málaga and the Costa del Sol.",
           "description_confirmed": true,
-          "repo": "https://github.com/RYangData/trip-malaga",
+          "repo": null,
           "live": "https://malaga-costa-del-sol.vercel.app",
           "tags": [
             "trip companion"
@@ -301,7 +301,7 @@
           "name": "London",
           "description": "Favourite London spots and places to eat.",
           "description_confirmed": true,
-          "repo": "https://github.com/RYangData/trip-london",
+          "repo": null,
           "live": "https://london-app-seven.vercel.app",
           "tags": [
             "trip companion"
