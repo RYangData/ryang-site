@@ -21,7 +21,12 @@
           "description_confirmed": false,
           "repo": "https://github.com/RYangData/meeting-notes-graphrag-agent",
           "live": null,
-          "tags": ["agents", "GraphRAG", "hybrid search", "evals"],
+          "tags": [
+            "agents",
+            "GraphRAG",
+            "hybrid search",
+            "evals"
+          ],
           "visibility": "public"
         },
         {
@@ -30,7 +35,11 @@
           "description_confirmed": false,
           "repo": "https://github.com/RYangData/astra-stock-analyst",
           "live": null,
-          "tags": ["multi-agent", "finance", "MCP"],
+          "tags": [
+            "multi-agent",
+            "finance",
+            "MCP"
+          ],
           "visibility": "public"
         },
         {
@@ -39,7 +48,11 @@
           "description_confirmed": false,
           "repo": "https://github.com/RYangData/gemma3-finqa-sft-vs-grpo",
           "live": null,
-          "tags": ["fine-tuning", "GRPO", "evals"],
+          "tags": [
+            "fine-tuning",
+            "GRPO",
+            "evals"
+          ],
           "visibility": "public"
         },
         {
@@ -48,7 +61,11 @@
           "description_confirmed": false,
           "repo": "https://github.com/RYangData/fpl-projection-backtest",
           "live": null,
-          "tags": ["forecasting", "optimisation", "backtesting"],
+          "tags": [
+            "forecasting",
+            "optimisation",
+            "backtesting"
+          ],
           "visibility": "public"
         },
         {
@@ -57,7 +74,11 @@
           "description_confirmed": false,
           "repo": "https://github.com/RYangData/clinical-trials-agent",
           "live": null,
-          "tags": ["agents", "ReAct", "tool use"],
+          "tags": [
+            "agents",
+            "ReAct",
+            "tool use"
+          ],
           "visibility": "public"
         },
         {
@@ -66,7 +87,11 @@
           "description_confirmed": false,
           "repo": "https://github.com/RYangData/agent-memory-and-observability",
           "live": null,
-          "tags": ["agents", "memory", "observability"],
+          "tags": [
+            "agents",
+            "memory",
+            "observability"
+          ],
           "visibility": "public"
         },
         {
@@ -75,7 +100,11 @@
           "description_confirmed": false,
           "repo": "https://github.com/RYangData/insurance-brochure-rag-dspy",
           "live": null,
-          "tags": ["RAG", "DSPy", "Qdrant"],
+          "tags": [
+            "RAG",
+            "DSPy",
+            "Qdrant"
+          ],
           "visibility": "public"
         },
         {
@@ -84,7 +113,10 @@
           "description_confirmed": false,
           "repo": "https://github.com/RYangData/llm-agents-from-first-principles",
           "live": null,
-          "tags": ["agents", "learning"],
+          "tags": [
+            "agents",
+            "learning"
+          ],
           "visibility": "public"
         },
         {
@@ -93,7 +125,11 @@
           "description_confirmed": false,
           "repo": "https://github.com/RYangData/hybrid-search-pgvector",
           "live": null,
-          "tags": ["retrieval", "pgvector", "RRF"],
+          "tags": [
+            "retrieval",
+            "pgvector",
+            "RRF"
+          ],
           "visibility": "public"
         },
         {
@@ -102,7 +138,10 @@
           "description_confirmed": false,
           "repo": "https://github.com/RYangData/llm-upskill-notes",
           "live": null,
-          "tags": ["notes", "learning"],
+          "tags": [
+            "notes",
+            "learning"
+          ],
           "visibility": "public"
         },
         {
@@ -111,7 +150,10 @@
           "description_confirmed": true,
           "repo": null,
           "live": "https://airunbookprep.com",
-          "tags": ["exam prep", "web app"],
+          "tags": [
+            "exam prep",
+            "web app"
+          ],
           "visibility": "public"
         }
       ]
@@ -121,15 +163,130 @@
       "title": "Trips",
       "lede": "Trip companions I built with coding agents: maps, plans and places for one trip each.",
       "items": [
-        { "name": "Côte d'Azur", "description": "Nice and Menton.", "description_confirmed": true, "repo": null, "live": "https://nice-anni-boo.vercel.app", "tags": ["trip companion"], "visibility": "public" },
-        { "name": "Paris", "description": "A long weekend in Paris.", "description_confirmed": true, "repo": null, "live": "https://paris-boo.vercel.app", "tags": ["trip companion"], "visibility": "public" },
-        { "name": "Valencia", "description": "Four days in Valencia.", "description_confirmed": true, "repo": null, "live": "https://valencia-boys.vercel.app", "tags": ["trip companion"], "visibility": "public" },
-        { "name": "Türkiye", "description": "Istanbul and Cappadocia.", "description_confirmed": true, "repo": null, "live": "https://turkey-app-neon.vercel.app", "tags": ["trip companion"], "visibility": "public" },
-        { "name": "Firenze", "description": "A few days in Florence.", "description_confirmed": true, "repo": null, "live": "https://florence-app-zeta.vercel.app/v2", "tags": ["trip companion"], "visibility": "public" },
-        { "name": "Dalmatia", "description": "Dubrovnik and Split.", "description_confirmed": true, "repo": null, "live": "https://holiday-app-tan.vercel.app", "tags": ["trip companion"], "visibility": "public" },
-        { "name": "Balkans", "description": "Corfu, Albania and Montenegro.", "description_confirmed": true, "repo": null, "live": "https://balkans-boys.vercel.app", "tags": ["trip companion"], "visibility": "public" },
-        { "name": "Grand Tour", "description": "A long loop around Europe.", "description_confirmed": true, "repo": null, "live": "https://europe-grand-tour.vercel.app", "tags": ["trip companion"], "visibility": "public" },
-        { "name": "London", "description": "Favourite London spots and places to eat.", "description_confirmed": true, "repo": null, "live": "https://london-app-seven.vercel.app", "tags": ["city guide"], "visibility": "private", "_note": "Private until the live site no longer shows workplace pins (see report)." }
+        {
+          "name": "Côte d'Azur",
+          "description": "Nice and Menton.",
+          "description_confirmed": true,
+          "repo": "https://github.com/RYangData/trip-nice",
+          "live": "https://nice-anni-boo.vercel.app",
+          "tags": [
+            "trip companion"
+          ],
+          "visibility": "public"
+        },
+        {
+          "name": "Paris",
+          "description": "A long weekend in Paris.",
+          "description_confirmed": true,
+          "repo": "https://github.com/RYangData/trip-paris",
+          "live": "https://paris-boo.vercel.app",
+          "tags": [
+            "trip companion"
+          ],
+          "visibility": "public"
+        },
+        {
+          "name": "Valencia",
+          "description": "Four days in Valencia.",
+          "description_confirmed": true,
+          "repo": null,
+          "live": "https://valencia-boys.vercel.app",
+          "tags": [
+            "trip companion"
+          ],
+          "visibility": "public"
+        },
+        {
+          "name": "Türkiye",
+          "description": "Istanbul and Cappadocia.",
+          "description_confirmed": true,
+          "repo": null,
+          "live": "https://turkey-app-neon.vercel.app",
+          "tags": [
+            "trip companion"
+          ],
+          "visibility": "public"
+        },
+        {
+          "name": "Firenze",
+          "description": "A few days in Florence.",
+          "description_confirmed": true,
+          "repo": null,
+          "live": "https://florence-app-zeta.vercel.app/v2",
+          "tags": [
+            "trip companion"
+          ],
+          "visibility": "public"
+        },
+        {
+          "name": "Dalmatia",
+          "description": "Dubrovnik and Split.",
+          "description_confirmed": true,
+          "repo": "https://github.com/RYangData/trip-croatia",
+          "live": "https://holiday-app-tan.vercel.app",
+          "tags": [
+            "trip companion"
+          ],
+          "visibility": "public"
+        },
+        {
+          "name": "Balkans",
+          "description": "Corfu, Albania and Montenegro.",
+          "description_confirmed": true,
+          "repo": null,
+          "live": "https://balkans-boys.vercel.app",
+          "tags": [
+            "trip companion"
+          ],
+          "visibility": "public"
+        },
+        {
+          "name": "Grand Tour",
+          "description": "A long loop around Europe.",
+          "description_confirmed": true,
+          "repo": "https://github.com/RYangData/trip-europe-grand-tour",
+          "live": "https://europe-grand-tour.vercel.app",
+          "tags": [
+            "trip companion"
+          ],
+          "visibility": "public"
+        },
+        {
+          "name": "Hong Kong",
+          "description": "A trip companion for Hong Kong.",
+          "description_confirmed": true,
+          "repo": null,
+          "live": "https://hongkong-app.vercel.app",
+          "tags": [
+            "trip companion"
+          ],
+          "visibility": "private",
+          "_note": "Repo staged PRIVATE (venue marketing photos); live alias not checked."
+        },
+        {
+          "name": "Paris, New Year",
+          "description": "New Year's Eve in Paris.",
+          "description_confirmed": true,
+          "repo": null,
+          "live": "https://paris-nye-app.vercel.app",
+          "tags": [
+            "trip companion"
+          ],
+          "visibility": "private",
+          "_note": "Repo staged PRIVATE; live alias not checked."
+        },
+        {
+          "name": "London",
+          "description": "Favourite London spots and places to eat.",
+          "description_confirmed": true,
+          "repo": null,
+          "live": "https://london-app-seven.vercel.app",
+          "tags": [
+            "city guide"
+          ],
+          "visibility": "private",
+          "_note": "Private until the live site no longer shows workplace pins (see report)."
+        }
       ]
     },
     {
@@ -143,7 +300,10 @@
           "description_confirmed": true,
           "repo": "https://github.com/RYangData/headcount",
           "live": "https://population-guess.vercel.app",
-          "tags": ["party game", "UN data"],
+          "tags": [
+            "party game",
+            "UN data"
+          ],
           "visibility": "public"
         },
         {
@@ -152,7 +312,10 @@
           "description_confirmed": true,
           "repo": "https://github.com/RYangData/sixty",
           "live": null,
-          "tags": ["multiplayer", "serverless"],
+          "tags": [
+            "multiplayer",
+            "serverless"
+          ],
           "visibility": "public"
         },
         {
@@ -161,7 +324,10 @@
           "description_confirmed": true,
           "repo": null,
           "live": "https://vsl-stock-league.vercel.app",
-          "tags": ["finance", "game"],
+          "tags": [
+            "finance",
+            "game"
+          ],
           "visibility": "public"
         },
         {
@@ -170,7 +336,10 @@
           "description_confirmed": true,
           "repo": "https://github.com/RYangData/taikiru-home",
           "live": "https://taikiru-home.vercel.app",
-          "tags": ["design study", "three.js"],
+          "tags": [
+            "design study",
+            "three.js"
+          ],
           "visibility": "public"
         }
       ]
