@@ -356,13 +356,13 @@
           "name": "Taikiru Home",
           "description": "A landing page for a fictional interior studio: a front-end design study.",
           "description_confirmed": true,
-          "repo": "https://github.com/RYangData/taikiru-home",
+          "repo": null,
           "live": "https://taikiru-home.vercel.app",
           "tags": [
             "design study",
             "three.js"
           ],
-          "visibility": "public"
+          "visibility": "hidden"
         }
       ]
     }
