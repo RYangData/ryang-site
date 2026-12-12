@@ -2,7 +2,7 @@
   "_readme": "Single source for the site. Run `npm run build` after editing. visibility: \"public\" = card with repo and live links; \"private\" = card with the live link only (repo link withheld; dropped if there is no live link); \"hidden\" = not rendered. description_confirmed=false means the line is a draft: replace it with the repo's GitHub description before publishing.",
   "person": {
     "name": "Richard Yang",
-    "intro": "I'm an AI engineer in London. I build LLM agents and evaluate them.",
+    "intro": "I like solving problems with AI. I started in traditional ML, statistics and time series, then fell for deep learning: computer vision first, then LLMs and agents. Ex-Deloitte, where I worked with large enterprises across many industries; now building AI at FAANG in London.",
     "links": {
       "github": "https://github.com/RYangData",
       "linkedin": "TODO: add LinkedIn URL (not guessed)",
