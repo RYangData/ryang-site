@@ -24,8 +24,13 @@
 
   <main id="main">
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <h1 class="display" id="hero-title">{{name}}</h1>
-      <p class="hero-sub">{{sub}}</p>
+      <div class="hero-head">
+        {{photo}}
+        <div>
+          <h1 class="display" id="hero-title">{{name}}</h1>
+          <p class="hero-sub">{{sub}}</p>
+        </div>
+      </div>
       <div class="hero-about">
         {{about}}
       </div>

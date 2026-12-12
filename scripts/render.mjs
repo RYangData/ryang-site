@@ -78,6 +78,7 @@ export function render(data, template) {
   return template
     .replaceAll('{{name}}', esc(person.name))
     .replaceAll('{{intro}}', esc(person.intro))
+    .replace('{{photo}}', typeof person.photo === 'string' && /^[\w.-]+\.(jpg|png|webp)$/.test(person.photo) ? `<img class="hero-photo" src="${esc(person.photo)}" width="112" height="112" alt="${esc(person.name)}">` : '')
     .replace('{{about}}', about)
     .replace('{{sub}}', sub)
     .replace('{{hero_links}}', heroLinks.join(''))

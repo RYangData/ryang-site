@@ -168,3 +168,7 @@ main { max-width: var(--measure); margin: 0 auto; padding: 0 var(--gutter); }
 .exp-role { color: var(--ink-soft); }
 .exp-now { margin-left: 0.5rem; padding: 0.05rem 0.45rem; border-radius: 4px; background: var(--tag); color: var(--accent-deep); font: 500 0.75rem/1.4 var(--mono); }
 @media (max-width: 34rem) { .exp li { grid-template-columns: 1fr; } }
+
+.hero-head { display: flex; align-items: center; gap: 1.5rem; }
+.hero-photo { width: 7rem; height: 7rem; border-radius: 50%; object-fit: cover; border: 1px solid var(--line); flex: none; }
+@media (max-width: 34rem) { .hero-head { gap: 1rem; } .hero-photo { width: 4.5rem; height: 4.5rem; } }
