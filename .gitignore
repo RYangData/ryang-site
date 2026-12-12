@@ -16,3 +16,4 @@ _private/
 .firecrawl/
 .DS_Store
 data/
+.vercel
